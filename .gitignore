@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+
+# Julia artifacts
+*.ji
+*.cov
+*.mem
+
+# Local environments and generated output
+.vscode/
+.idea/
+tmp/
+output/

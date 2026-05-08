@@ -1,0 +1,21 @@
+name = "PqBacktestOverfitting"
+uuid = "5c7d8b51-2af2-4f1b-b3ae-3b7a8f1e3b21"
+authors = ["André Camatta <andrecamatta@gmail.com>"]
+version = "0.1.0"
+license = "MIT"
+
+[deps]
+Combinatorics = "861a8166-3701-5b0c-9a16-15d98fcdc6aa"
+DataFrames = "a93c6f00-e57d-5684-b7b6-d8193f3e46c0"
+Distributions = "31c24e10-a181-5473-b8eb-7969acd0382f"
+Printf = "de0858da-6303-5e67-8744-51eddeeeb8d7"
+Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
+Statistics = "10745b16-79ce-11e8-11f9-7d13ad32a3b2"
+StatsBase = "2913bbd2-ae8a-5f71-8c99-4fb6c76f3a91"
+
+[compat]
+Combinatorics = "1"
+DataFrames = "1"
+Distributions = "0.25"
+StatsBase = "0.34"
+julia = "1.10"
